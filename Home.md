@@ -298,10 +298,10 @@ Se agradece la guía del docente durante el desarrollo del reto y las discusione
 ## 6. Diagramas UML
 
 ### 6.1 Diagrama de Componentes
-![Diagrama de Componentes](docs/img/uml%20component%20diagram.png)
+![Diagrama de Componentes](uml_component_diagram.png)
 
 ### 6.2 Diagrama de Módulos de Firmware
-![Diagrama de Módulos de Firmware](docs/img/uml%20modulos%20firmware.png)
+![Diagrama de Módulos de Firmware](uml_modulos_firmware.png)
 
 
 
