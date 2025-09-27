@@ -293,6 +293,16 @@ Los resultados obtenidos en laboratorio evidencian que el sistema es viable y qu
 
 Se agradece la guía del docente durante el desarrollo del reto y las discusiones técnicas con los compañeros de equipo, que fortalecieron distintas áreas del proyecto.
 
+---
+
+## 6. Diagramas UML
+
+### 6.1 Diagrama de Componentes
+![Diagrama de Componentes](uml%20component%20diagram.png)
+
+### 6.2 Diagrama de Módulos de Firmware
+![Diagrama de Módulos de Firmware](docs/img/uml%20modulos%20firmware.png)
+
 
 [1] E. Mayorga Rincón, “Lluvias en Cundinamarca provocan graves deslizamientos en vía Tabio-Cajicá: estas son imágenes de la emergencia,” El Tiempo, 20 mayo 2025. [Online]. Disponible en: https://www.eltiempo.com/bogota/lluvias-en-cundinamarca-provocan-graves-deslizamientos-en-via-tabio-cajica-imagenes-de-la-retratan-la-emergencia-3455430. [Accedido: 04-agosto-2025].
 
