@@ -174,7 +174,7 @@ Ejemplo de salida en consola:
 
 ### **3.4. Tablero de control embebido**
 
-En cumplimiento del **Challenge 2**:contentReference[oaicite:0]{index=0}, se implementó un **servidor web embebido en el ESP32**, que corre sobre la WLAN de la Alcaldía. Este tablero de control incluye:  
+En cumplimiento del **Challenge 2**, se implementó un **servidor web embebido en el ESP32**, que corre sobre la WLAN de la Alcaldía. Este tablero de control incluye:  
 
 - **Visualización en tiempo real** de humedad, lluvia e inclinación/vibración.  
 - **Gráficas históricas recientes** (últimos 5–10 minutos de datos).  
@@ -192,7 +192,8 @@ La interfaz fue desarrollada en HTML/CSS con soporte básico de JavaScript, serv
 - No se implementaron rutinas de tolerancia a fallos en la conexión con la IMU.  
 - El registro histórico está limitado por la memoria del ESP32 (buffer circular de los últimos 600 s).  
 - La interfaz web, aunque funcional, no cuenta aún con autenticación de usuarios.  
-- El sistema carece de almacenamiento persistente (no se usa SPIFFS/SD), por lo que el histórico se pierde al reiniciar el dispositivo.  
+- El sistema carece de almacenamiento persistente (no se usa SPIFFS/SD), por lo que el histórico se pierde al reiniciar el dispositivo.
+-Durante la integración del servidor web, se descubrió que los pines del ADC2 del ESP32 (ej. GPIO4) entran en conflicto con el módulo WiFi, lo que provocaba que el sensor de humedad registrara siempre 100%. Para solucionarlo, se migró la conexión del sensor a un pin del ADC1 (GPIO32), que es totalmente compatible con WiFi y permitió recuperar lecturas correctas.  
 
 ---
 
